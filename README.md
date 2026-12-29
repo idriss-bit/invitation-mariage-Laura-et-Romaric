@@ -22,6 +22,7 @@ Tout se trouve dans `index.html`.
 | Moyens d'envoyer l'argent (Interac, Mobile Money) | `PAIEMENT` |
 | Adresse de la feuille Google des vœux et présences | `ENREGISTREMENT` |
 | Lien utilisé par les cartes cadeaux | `BILLET` (vide : l'adresse de la page) |
+| Image montrée avec le lien (WhatsApp, Facebook) | `img/apercu.jpg` et les balises `og:` en haut de la page |
 | Musique | Le fichier du dossier `son/` |
 
 ## Vœux et présences
