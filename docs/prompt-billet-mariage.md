@@ -92,8 +92,8 @@ TABLEAU DE BORD (/admin)
 
 INVITATIONS PERSONNALISÉES (rubrique « Invités et envois » du tableau de bord)
 Chaque invité reçoit sa propre invitation, à son nom, par son propre lien.
-- Ajouter un invité : nom à afficher (par exemple « Famille Talla » ou « Tonton Paul et Tata Rose »), numéro WhatsApp avec indicatif (facultatif) et nombre de places. Je peux aussi coller une liste de noms, un par ligne, pour en ajouter plusieurs d'un coup.
-- Dès l'enregistrement, un lien unique est généré automatiquement, court et lisible, terminé par un code aléatoire de 8 caractères pour que personne ne puisse deviner celui d'un autre : /i/famille-talla-k7m2x9qa. Le lien ne change plus, même si je corrige le nom.
+- Ajouter un invité : nom à afficher (par exemple « Famille KODIE » ou « Tonton Paul et Tata Rose »), numéro WhatsApp avec indicatif (facultatif) et nombre de places. Je peux aussi coller une liste de noms, un par ligne, pour en ajouter plusieurs d'un coup.
+- Dès l'enregistrement, un lien unique est généré automatiquement, court et lisible, terminé par un code aléatoire de 8 caractères pour que personne ne puisse deviner celui d'un autre : /i/famille-kodie-k7m2x9qa. Le lien ne change plus, même si je corrige le nom.
 - Message d'envoi : un modèle enregistré une fois et modifiable, où {nom} et {lien} sont remplacés automatiquement. Modèle de départ :
   « Bonjour {nom}, c'est avec une immense joie que Laura Estelle et Romaric vous invitent à leur mariage, le samedi 12 juin 2027. Votre invitation personnelle vous attend ici : {lien} »
 - Pour chaque invité, trois boutons : « Envoyer par WhatsApp » (ouvre sa conversation avec le message complet déjà écrit, ou le choix du contact si je n'ai pas mis de numéro), « Copier le message » et « Voir son invitation ».

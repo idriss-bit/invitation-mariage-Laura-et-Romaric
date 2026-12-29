@@ -9,7 +9,7 @@ Billet d'invitation numérique, en bleu, or et blanc, pour le samedi 12 juin 202
 
 ## Une invitation par invité
 
-Ajoutez le nom de l'invité à la fin du lien, avec des tirets : `https://votre-adresse/#Famille-Talla`. Son nom s'affiche sur la couverture.
+Ajoutez le nom de l'invité à la fin du lien, avec des tirets : `https://idriss-bit.github.io/invitation-mariage-Laura-et-Romaric/#Famille-KODIE`. Son nom s'affiche sur la couverture.
 
 ## Modifier le billet
 
