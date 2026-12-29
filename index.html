@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr" class="closed"><head><meta charset="utf-8">
+<title>Laura Estelle et Romaric, 12 juin 2027</title>
+<meta property="og:title" content="Laura Estelle et Romaric se marient"><meta property="og:description" content="Samedi 12 juin 2027. Touchez pour ouvrir votre invitation."><meta property="og:type" content="website"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carattere&family=Lora:wght@400;600&family=Playfair+Display:wght@600&family=Roboto:wght@300;400;600&family=Tinos:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--nuit:#06163f;--encre:#0b2260;--or:#c39a3f;--orfonce:#7d5c14;--clair:#f4f7ff;--t:Tinos,"Times New Roman",serif;--s:Roboto,Arial,sans-serif;--c:Carattere,cursive}
+*{box-sizing:border-box;min-width:0}
+html{background:#020a22}html.closed,html.closed body{overflow:hidden;height:100%}
+body{margin:0;background:#020a22;color:var(--clair);font:300 15px/1.5 var(--s);text-align:center;overflow-x:clip}
+h1,h2,h3,p,ol,figure{margin:0;padding:0;font-weight:inherit;list-style:none}img{display:block;max-width:none}
+a,button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+main{position:relative;width:100%;max-width:480px;margin:auto;background:var(--nuit) url(img/velours.webp) 0 0/512px;overflow:hidden;container-type:inline-size}
+section{position:relative}
+h2{font:700 22px/1.15 var(--t);text-transform:uppercase}
+.flotte{position:absolute;pointer-events:none;animation:flotte var(--d,5.5s) ease-in-out var(--p,0s) infinite}
+.flotte img{width:100%}
+
+/* Couverture */
+#open{position:fixed;inset:0;z-index:20;display:grid;place-items:center;overflow:hidden;background:linear-gradient(155deg,#1c49b4,#0a2263 45%,#020a22);transition:opacity .7s 1.15s,visibility 0s 1.9s}
+#carte{position:relative;z-index:1;width:min(74vw,312px);height:min(106vw,446px);background:#f5f8ff url(img/papier.webp) 50% 0/420px;color:var(--encre);border-radius:8px;box-shadow:0 20px 50px #01061bb0;transition:transform 1s .55s cubic-bezier(.6,0,.75,.4),opacity .8s .8s}
+.coin{position:absolute;inset:0;overflow:hidden;border-radius:8px;pointer-events:none}.coin img{position:absolute;width:205px;transition:transform .9s cubic-bezier(.3,.6,.4,1),filter .9s,opacity .9s .1s}
+.coin img:first-child{left:-82px;top:-88px}.coin img:last-child{right:-82px;bottom:-88px;rotate:180deg}
+#coeur{position:absolute;left:50%;top:20px;width:60px;height:60px;margin-left:-30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#16409f,#06163f 70%);display:grid;place-items:center;box-shadow:0 4px 14px #06163f70;transition:transform .7s,opacity .7s;animation:bat 1.8s ease-in-out infinite}#coeur svg{width:27px;fill:#f6e3ae}
+#carte>div:last-child{position:absolute;left:12px;right:12px;top:22.5%;bottom:9%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;font:400 17px/1.35 Lora,serif}
+.noms{font-family:var(--c);line-height:1.12;font-weight:400}.noms i{display:block;font-style:normal;font-size:.72em;line-height:1.3}
+#carte .noms{font-size:39px}
+.filet{display:flex;align-items:center;gap:10px}.filet::before,.filet::after{content:"";width:36px;height:1px;background:linear-gradient(90deg,#0000,var(--or))}.filet::after{scale:-1 1}.filet svg{width:15px;fill:var(--or)}
+#pour b{display:block;font-weight:600;font-size:19px;line-height:1.25;text-wrap:balance}
+.rond{min-height:48px;padding:10px 32px;border:0;border-radius:24px;background:var(--encre);color:#fff;font-weight:600;cursor:pointer;box-shadow:0 5px 14px #06163f60}
+#carte.long .noms{font-size:34px}
+.va #carte{transform:translateY(-105vh) rotate(-2deg);opacity:.2}.va #coeur{transform:scale(2.6);opacity:0}
+.va .coin{overflow:visible}.va .coin img{opacity:0;filter:blur(7px)}.va .coin img:first-child{transform:translate(-70px,-60px) scale(1.55)}.va .coin img:last-child{transform:translate(-70px,-60px) scale(1.55)}
+html:not(.closed) #open{opacity:0;visibility:hidden;pointer-events:none}
+.fleur{position:absolute;fill:var(--k);animation:derive var(--d) linear var(--p) infinite}
+.pet{position:fixed;z-index:30;pointer-events:none;animation:vole 1ms cubic-bezier(.15,.7,.5,1) both}.pet svg,.fleur{display:block}
+
+/* Accueil */
+#hero{padding-top:62px}#hero h1{font:600 clamp(13px,3.4cqw,24px)/1.4 "Playfair Display",serif;letter-spacing:.14em;text-transform:uppercase}
+#mains{width:100%;margin-top:1cqw}#mains img{width:100%}
+#hero .noms{font-size:clamp(46px,13.4cqw,96px);padding:6cqw 0 17cqw}
+
+/* Cartouches */
+.cart{position:relative;width:93.2%;margin:auto;color:var(--encre);padding:calc(13cqw + 20px) 9% calc(28cqw + 34px)}
+.cart>*{position:relative}.fond{position:absolute!important;inset:0;background:#f5f8ff url(img/papier.webp) 50% 0/100% auto}.cart>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none}
+.duo{display:grid;grid-template-columns:1fr 1px 1fr;gap:0 8px;margin-top:28px;font:clamp(19px,5.2cqw,24px)/1.35 var(--t)}.duo>i{background:var(--or);margin:4px 0}.duo b{display:block;font-weight:400;color:#7d5c14;font-size:.85em}.duo small{display:block;margin-top:8px;font:400 15px/1.4 var(--s);color:#222}
+.annonce{margin:44px 0 22px;font:14.5px/1.45 var(--t);color:#000;text-transform:uppercase;text-wrap:balance}
+.cart .noms{font-size:clamp(42px,11.6cqw,58px)}.cart .noms i{margin:10px 0 6px}
+.lieu{margin-top:52px;font:clamp(21px,5.6cqw,27px)/1.45 var(--t);text-wrap:balance;color:#000;text-transform:none}
+.lieu small{display:block;font-size:clamp(17px,4.6cqw,21px);margin-top:4px;color:#222}.suite{font:clamp(17px,4.6cqw,21px)/1.4 var(--t);margin-top:18px;text-wrap:balance}
+.date{display:grid;grid-template-columns:auto auto auto;justify-content:center;align-items:center;gap:4px clamp(10px,3.2cqw,18px);margin-top:20px;font:clamp(25px,7cqw,34px)/1.25 var(--t);text-align:left}
+.date>span:first-child{grid-column:1;text-align:right;font-size:clamp(18px,5cqw,24px)}.date>span:nth-child(2){grid-column:3;font-size:clamp(18px,5cqw,24px)}
+.date b{font:400 clamp(80px,22.5cqw,112px)/1 var(--t);text-align:right}.date i{width:1px;height:clamp(66px,18cqw,90px);background:var(--or)}
+.satin{left:-16cqw;right:-16cqw;--r:-6px;--d:7s}
+.drape{position:relative;height:0;z-index:3}
+.drape .satin{top:-45.5cqw}.drape .bq{width:48cqw;top:-50cqw;--r:-10px;--p:.4s}
+.gr{left:-20cqw}.dr{right:-20cqw}
+.apres{padding-top:32cqw}
+
+/* Réception */
+#compte{display:grid;grid-template-columns:repeat(4,1fr);margin:14px -5% 0;font:clamp(14px,3.8cqw,18px)/1.3 var(--t)}#compte b{display:block;font:700 clamp(38px,11cqw,60px)/1.1 var(--t);font-variant-numeric:tabular-nums}#compte span+span{border-left:1px solid var(--or)}
+.sst{font:700 clamp(20px,5.4cqw,26px)/1.3 var(--t);text-transform:uppercase;margin-top:40px}
+.heures{display:flex;justify-content:center;gap:26px;margin-top:24px;font:14px/1.3 var(--t);text-transform:uppercase}.heures b{display:block;font:700 24px/1.5 var(--t);text-transform:none}
+#cal{margin-top:20px;border:1px solid #0b226050;border-radius:8px;background:#ffffff90;font-family:var(--t);color:var(--encre);margin-inline:-3%}#cal b{display:block;font-size:17px;padding:11px;border-bottom:1px solid #0b226030}
+#cal ol{display:grid;grid-template-columns:repeat(7,1fr)}#cal li{height:36px;display:grid;place-items:center;font-size:15px}#cal .j{font-size:13px;color:#46547e;border-bottom:2px solid var(--encre);margin-bottom:6px}
+#cal .oui{color:#fff;font-weight:700;background:center/36px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230b2260' stroke='%23c39a3f' d='M12 21.2C3.500 15 1.700 11 1.700 8A5.500 5.500 0 0 1 12 5.300 5.500 5.500 0 0 1 22.300 8c0 3-1.800 7-10.300 13.200z'/%3E%3C/svg%3E");animation:bat 1.8s ease-in-out infinite}
+.souligne{display:inline-block;margin-top:16px;padding:8px;font:17px/1.4 var(--t);text-underline-offset:4px}
+
+/* Boutons, lieu, tenue */
+#conf{padding-top:25cqw}#confirmer{animation:appel 1.8s ease-in-out infinite}#ici{width:max-content;margin:-6px auto 0;position:relative;font:19px/1.3 var(--t);cursor:pointer}#ici svg{display:block;width:62px;margin:0 auto 9px;fill:#fff;filter:drop-shadow(0 3px 6px #01061b);animation:tape 1.8s ease-in-out infinite}
+.bouton{min-height:44px;padding:9px 28px;border:1px solid var(--or);border-radius:22px;background:#143684;color:#fff;font-weight:400;font-size:15px;letter-spacing:.02em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-block}
+#lieu{padding:36px 20px 0}#lieu p{margin-top:10px;font-size:16px}
+#itineraire{margin-top:44px;margin-bottom:0}.sous{font:18px/1.4 var(--t);margin:4px 0 16px}#versmaps{display:block;margin-inline:-6px}#carteroute{display:block;width:100%;border-radius:8px;border:1px solid #0b226050}.trajet{stroke-dasharray:100;stroke-dashoffset:0;transition:stroke-dashoffset 3.5s ease-in-out .3s}.t2{transition-duration:1s;transition-delay:3.6s}#itineraire:not(.la) .trajet{stroke-dashoffset:100}#etapes{margin:18px 0;text-align:left;font:18px/1.4 var(--t);display:grid;gap:9px}#etapes li{position:relative;padding-left:26px}#etapes li::before{content:"";position:absolute;left:4px;top:.45em;width:9px;height:9px;border-radius:50%;background:var(--or)}.aller{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}.aller .bleu{font-size:15px;line-height:1.4}.aller b{display:block;font-size:16px;font-weight:600}.source{margin-top:12px;font-size:12px;color:#46547e}
+#tenue{padding:92px 0 84px}#tenue .bq{width:44cqw;left:-19cqw;top:10cqw;--r:-10px}#tenue p{font:20px/1.5 var(--t);margin:6px 0 10px}
+.ronds{display:flex;justify-content:center;gap:16px}.ronds i{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 1.5px #ffffff80}
+
+#adresse{font:19px/1.5 var(--t)}#adresse b{display:block;font-size:24px;margin-bottom:4px;color:#f6e3ae}#route{margin-top:20px}
+/* Cartes à double filet */
+.page{position:relative;width:92%;margin:0 auto 54px;padding:44px 24px 40px;color:var(--encre);background:#f5f8ff url(img/papier.webp) 50% 0/100% auto;border-radius:9px}
+.page::before,.page::after{content:"";position:absolute;pointer-events:none;border-radius:6px;inset:8px;border:2.5px solid var(--or)}.page::after{inset:13px;border:1px solid var(--encre);border-radius:3px}
+#prog{margin-top:12px}#prog li{position:relative;display:grid;grid-template-columns:54px 1fr 14px 1.35fr;gap:0 12px;align-items:center;min-height:74px}#prog img{width:54px}#prog span{text-align:right;font-size:14px;line-height:1.25}#prog div{text-align:left;font-size:16px}
+#prog i{position:relative;width:11px;height:11px;border-radius:50%;background:var(--encre);justify-self:center;z-index:1;box-shadow:0 0 0 2px #f5f8ff,0 0 0 3px var(--or)}#prog li:not(:last-child) i::after{content:"";position:absolute;left:5px;top:11px;height:63px;border-left:1px solid var(--or);transform-origin:top;transition:scale .8s calc(var(--i)*.3s + .2s)}
+#prog:not(.la) i::after{scale:1 0}
+
+/* Livre d'or */
+#livre{padding-bottom:128px;margin-bottom:60px;text-align:left}#livre h2{text-align:center;margin-bottom:22px}
+form{display:grid;gap:14px;text-align:left}input,textarea,select{width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--encre);border-radius:8px;background:#ffffffb0;color:var(--encre);font-size:16px}textarea{min-height:112px;resize:vertical}::placeholder{color:#5f6e9c;opacity:1}
+.ligne{display:flex;justify-content:space-between;align-items:center;gap:12px}.bleu{min-height:44px;padding:9px 20px;border:0;border-radius:7px;background:var(--encre);color:#fff;font-weight:400;cursor:pointer;text-decoration:none;text-align:center}#baguette{width:46px;height:44px;border:0;border-radius:8px;background:#0b226018;font-size:19px;cursor:pointer}
+#vetat,#merci{color:var(--orfonce);font-weight:400}#vetat:empty,#merci:empty,#note:empty{display:none}
+#note{margin:18px 0 0;font-size:14px;color:var(--orfonce);font-weight:400}#voeux{margin-top:20px;display:grid;gap:12px}
+#voeux article{border:1px solid #0b226050;border-radius:9px;background:#ffffff90;padding:14px 14px 15px;display:flex;flex-direction:column-reverse;animation:eclot .7s cubic-bezier(.3,1.3,.5,1)}#voeux p{font-size:16px;line-height:1.55;color:#13214b;white-space:pre-line;overflow-wrap:anywhere}#voeux footer{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:#46547e;margin-bottom:6px}#voeux b{font-weight:600;font-size:16px;color:var(--encre);overflow-wrap:anywhere}
+#bqlivre{z-index:1;width:40cqw;left:-12cqw;bottom:-12cqw;--r:-10px}
+
+/* Boîte cadeau */
+#cadeau{padding-bottom:40px}#boite{position:relative;display:block;width:300px;height:308px;margin:6px auto 0;border:0;padding:0;background:none;cursor:pointer}
+#grande{position:absolute;left:31px;top:60px;width:238px;animation:flotte 3s ease-in-out infinite;--r:-6px}.pop #grande{animation:pop .7s both}
+.petit{position:absolute;animation:envol var(--d) ease-in-out var(--p) infinite}.etoile{position:absolute;color:#f6e3ae;animation:etoile var(--d) ease-in-out var(--p) infinite}
+.conf{position:absolute;left:50%;top:32%;width:6px;height:6px;animation:conf var(--d) ease-out var(--p) infinite}
+#dire{font-weight:400;animation:pulse 2.2s ease-in-out infinite}#phrase{margin-top:36px;font-size:16px}
+#fin{height:47cqw}#fin .satin{top:-13cqw}#fin .bq{width:46cqw;right:-17cqw;top:2cqw;--r:-10px}
+.pied{position:relative;padding:18px 20px 146px;font-size:14px;color:#cfdaf5}.pied .souligne{font:inherit;background:none;border:0;text-decoration:underline;cursor:pointer;margin:0}
+
+#son,#defile{position:fixed;z-index:15;right:max(14px,calc(50% - 226px));bottom:18px;width:50px;height:50px;border:1px solid var(--or);border-radius:50%;background:#0b2260;box-shadow:0 5px 16px #01061b90;display:flex;align-items:center;justify-content:center;gap:3px;cursor:pointer}#son i{width:3px;height:20px;border-radius:2px;background:#f6e3ae;scale:1 .25}#son.joue i{animation:onde .9s ease-in-out infinite alternate}#son.joue i:nth-child(2){animation-delay:-.5s}#son.joue i:nth-child(3){animation-delay:-.2s}#son.joue i:nth-child(4){animation-delay:-.7s}#son:not(.joue)::after{content:"";position:absolute;width:30px;height:2px;background:#f6e3ae;rotate:-45deg}
+#defile{bottom:78px}#defile svg{width:24px;fill:none;stroke:#f6e3ae;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}#defile .pa,#defile.va .fl{display:none}#defile.va .pa{display:block}
+@keyframes onde{to{scale:1 1}}
+
+/* Fenêtres */
+dialog{width:min(92vw,460px);max-height:92dvh;margin:auto;border:0;padding:0;border-radius:12px;background:#f5f8ff url(img/papier.webp) 50% 0/100% auto;color:var(--encre);text-align:center;overflow:auto}dialog::backdrop{background:#020a22d0}dialog[open]{animation:eclot .5s cubic-bezier(.3,1.2,.5,1)}
+dialog>div{padding:42px 26px 30px;position:relative}.x{position:absolute;right:8px;top:8px;width:44px;height:44px;border:0;background:none;font-size:24px;cursor:pointer}
+.choix{display:grid;gap:12px;margin-top:22px}.choix a{border:1px solid var(--encre);background:none;color:var(--encre)}
+#volet{display:none;margin-top:24px}#volet.ouvert{display:block}label{display:grid;gap:4px;font-weight:400;align-content:end}.deux{display:grid;grid-template-columns:1fr 1fr;gap:12px}fieldset{border:0;padding:0;margin:0}legend{padding:0;font-weight:400}#moments{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.case{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:300;line-height:1.3}.case input{flex:none;width:21px;height:21px;min-height:0;accent-color:var(--encre)}
+.mot{font:17px/1.45 var(--t);margin:10px 0 20px;text-wrap:balance}.cache{position:absolute;opacity:0;pointer-events:none}
+#genre{display:grid;grid-template-columns:1fr 1fr;gap:8px}#genre label{display:block;position:relative;text-align:center;cursor:pointer}#genre input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;cursor:pointer}#genre span{display:grid;place-items:center;min-height:48px;padding:6px;border:1px solid var(--encre);border-radius:8px;line-height:1.25}#genre :checked+span{background:var(--encre);color:#fff}#genre :focus-visible+span{outline:2px solid var(--or);outline-offset:3px}
+.somme{display:grid;align-items:end;grid-template-columns:1.25fr 1fr;gap:12px}#montant,#devise{height:50px}#montant{font-weight:600;font-size:20px}#cmot{min-height:70px}
+.cc{position:relative;overflow:hidden;min-height:212px;padding:26px 24px 24px;border-radius:12px;color:#fff;text-align:left;background:#06163f url(img/velours.webp) 0 0/420px;box-shadow:0 10px 26px #06163f70;font:15px/1.4 var(--t)}.cc::before{content:"";position:absolute;inset:8px;border:1.5px solid var(--or);border-radius:7px;pointer-events:none}
+.cc img{position:absolute;width:176px;right:-62px;bottom:-66px}.cc>*:not(img){position:relative;display:block;overflow-wrap:anywhere}.cc .g{color:#f6e3ae}.cc .m{font:700 clamp(32px,11vw,46px)/1.15 var(--t);margin:2px 0 6px}.cc .p{font:29px/1.15 var(--c)}.cc .t{margin-top:8px;padding-right:74px;white-space:pre-line}.cc .d{margin-top:10px;padding-right:96px;font-weight:700}
+#cetat{color:var(--orfonce);font-weight:400}#cetat:empty{display:none}#payer{font-size:14px;line-height:1.45}#drecu .cc{margin-top:20px}
+#signe{display:block;width:max-content;max-width:100%;margin:30px auto 0;padding:8px 14px;font:17px/1.5 var(--t);color:#e9eefc;text-decoration:none}#signe b{display:block;margin:2px 0 6px;font:400 clamp(38px,10.5cqw,52px)/1.2 var(--c);color:#f6e3ae}#signe .filet{justify-content:center}#signe u{display:block;margin-top:10px;font-size:18px;text-underline-offset:4px;text-decoration-color:var(--or)}
+
+@keyframes appel{0%,30%,100%{box-shadow:0 0 0 0 #f6e3ae00}40%{box-shadow:0 0 0 0 #f6e3aeb0}75%{box-shadow:0 0 0 16px #f6e3ae00}}
+@keyframes tape{0%,70%,100%{transform:translateY(8px)}35%{transform:translateY(-7px) scale(.94)}}
+@keyframes flotte{50%{transform:translateY(var(--r))}}
+@keyframes bat{0%,45%,100%{transform:none}15%{transform:scale(1.12)}30%{transform:scale(1.02)}}
+@keyframes derive{0%{transform:translateY(-6vh) rotate(-16deg)}25%{transform:translate(18px,22vh) rotate(16deg)}50%{transform:translate(0,50vh) rotate(-16deg)}75%{transform:translate(20px,79vh) rotate(16deg)}100%{transform:translateY(108vh) rotate(-16deg)}}
+@keyframes vole{0%{opacity:0;transform:scale(.3)}8%{opacity:1}35%{transform:translate(var(--dx),var(--dy)) rotate(calc(var(--rr)*-1))}100%{transform:translate(var(--x),var(--y)) rotate(var(--rr));opacity:.7}}
+@keyframes eclot{from{transform:translateY(20px) scale(.96)}}
+@keyframes envol{0%,100%{translate:0 0;opacity:1;rotate:0deg}55%{translate:calc(var(--s)*6px) -28px;opacity:1;rotate:calc(var(--s)*9deg)}80%{translate:calc(var(--s)*14px) -56px;opacity:0}81%{translate:0 0;opacity:0}}
+@keyframes etoile{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes conf{0%{transform:none;opacity:0}15%{opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(540deg);opacity:0}}
+@keyframes pulse{50%{opacity:.55}}
+@keyframes pop{45%{transform:translateY(-14px) scale(1.08) rotate(-3deg)}100%{transform:none}}
+@media(min-width:760px){.pied{padding-bottom:46px}#son,#defile{right:max(24px,calc(50% - 426px))}main{max-width:900px}main{border-inline:1px solid #ffffff22}
+.cart{width:640px;padding:104px 70px 200px}.satin{left:50%;right:auto;width:960px;margin-left:-480px}.drape .satin{top:-215px}.drape .bq{width:300px;top:-250px}.gr{left:20px}.dr{right:20px}.apres{padding-top:210px}#conf{padding-top:190px}
+.page{width:640px;padding-inline:56px}#tenue .bq{width:260px;left:40px;top:30px}#bqlivre{width:230px;left:-120px;bottom:-90px}#fin{height:280px}#fin .satin{top:-70px}#fin .bq{width:270px;right:10px;top:10px}#mains{width:100%}#hero .noms{padding:30px 0 90px}}
+@media(min-width:760px) and (min-height:700px){#carte{zoom:1.3}}
+@media(max-width:400px){#carte{width:80vw;height:112vw}#carte .noms{font-size:35px}#carte.long .noms{font-size:30px}#coeur{top:14px;width:52px;height:52px;margin-left:-26px}#carte>div:last-child{top:20%;bottom:7%;font-size:16px}.coin img{width:185px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pet,.conf,#open .fleur{display:none}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f" viewBox="0 0 24 24"><path d="M12 21.200C3.500 15 1.700 11 1.700 8A5.500 5.500 0 0 1 12 5.300 5.500 5.500 0 0 1 22.300 8c0 3-1.800 7-10.300 13.200z"/></symbol></svg>
+
+<div id="open"><div id="carte"><span class="coin"><img src="img/bouquet.webp" alt=""><img src="img/bouquet.webp" alt=""></span><span id="coeur"><svg viewBox="0 0 24 24"><path d="M12 21.200C3.500 15 1.700 11 1.700 8A5.500 5.500 0 0 1 12 5.300 5.500 5.500 0 0 1 22.300 8c0 3-1.800 7-10.300 13.200z"/></svg></span>
+<div><p class="noms">Laura Estelle<i>&amp;</i>Romaric</p><span class="filet"><svg viewBox="0 0 24 24"><path d="M12 2c3 4 3 7 0 10-3-3-3-6 0-10zM2 8c5-1 8 1 9 6-5 1-8-1-9-6zM22 8c-5-1-8 1-9 6 5 1 8-1 9-6zM12 14l2 4-2 5-2-5z"/></svg></span><p>12 juin 2027</p><p id="pour"></p><button class="rond" id="ouvrir">Ouvrir</button></div></div></div>
+
+<main>
+<section id="hero"><h1>Notre mariage</h1><div id="mains"><img src="img/mains.webp" alt="Deux mains gantées de satin blanc tiennent une enveloppe bleue scellée de cire dorée"></div><p class="noms">Laura Estelle<i>&amp;</i>Romaric</p></section>
+
+<section class="cart"><h2>Info cérémonie</h2>
+<div class="duo"><p>M. Kodie Théophile<b>et</b>Mme Djuidje Madeleine<small>Famille de la mariée</small></p><i></i><p>M. Noubensi Njojo Robert<b>et</b>Mme Kuissu Élisabeth<small>Famille du marié</small></p></div>
+<p class="annonce">Nous avons la joie de vous annoncer le mariage de nos enfants</p>
+<p class="noms">Laura Estelle<i>&amp;</i>Romaric</p>
+<p class="lieu">CÉRÉMONIE CIVILE<br>Maison de campagne<small>3743, chemin Royal<br>Saint-François-de-l’Île-d’Orléans<br>Québec, Canada G0A 3S0</small></p>
+<div class="date"><span>À 16 h 30</span><span>SAMEDI</span><b>12</b><i></i><span>JUIN<br>2027</span></div>
+<p class="suite">Suivie d’un vin d’honneur et de la coupure du gâteau d’anniversaire de la mariée</p>
+<a class="souligne" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=3743%20chemin%20Royal%2C%20Saint-Fran%C3%A7ois-de-l%27%C3%8Ele-d%27Orl%C3%A9ans%2C%20QC%20G0A%203S0%2C%20Canada">Itinéraire vers la cérémonie</a></section>
+<div class="drape"><span class="flotte satin"><img src="img/satin.webp" alt=""></span><span class="flotte bq gr"><img src="img/bouquet.webp" alt=""></span></div>
+
+<section class="apres"></section>
+<section class="cart"><h2>Info réception</h2>
+<p class="lieu" style="margin-top:26px;font-size:clamp(17px,4.6cqw,22px);text-transform:uppercase">La réception aura lieu à&nbsp;:</p>
+<div class="date" style="margin-top:8px"><span>20 h 00</span><span>SAMEDI</span><b>12</b><i></i><span>JUIN<br>2027</span></div>
+<p class="sst">Compte à rebours</p><p id="compte"></p>
+<div class="heures"><p>Accueil des invités<b>19 h 00</b></p><p>Réception<b>20 h 00</b></p></div>
+<p class="suite" style="margin-top:10px">Jusqu’à l’heure de fermeture</p>
+<div id="cal"><b>Juin 2027</b><ol></ol></div>
+<a class="souligne" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mariage%20de%20Laura%20Estelle%20et%20Romaric&amp;dates=20270612T163000/20270612T235900&amp;ctz=America/Toronto&amp;location=3743%20chemin%20Royal%2C%20Saint-Fran%C3%A7ois-de-l%27%C3%8Ele-d%27Orl%C3%A9ans%2C%20QC%20G0A%203S0%2C%20Canada&amp;details=16%20h%2030%20%3A%20c%C3%A9r%C3%A9monie%20civile%2C%203743%20chemin%20Royal.%2019%20h%20%3A%20accueil%2C%2020%20h%20%3A%20r%C3%A9ception%20au%20Centre%20Le%20Sillon%2C%20salle%20554%2C%203491%20chemin%20Royal.">Ajouter au calendrier</a></section>
+<div class="drape"><span class="flotte satin" style="scale:-1 1"><img src="img/satin.webp" alt=""></span><span class="flotte bq dr"><img src="img/bouquet.webp" alt=""></span></div>
+
+<section id="conf"><button class="bouton" id="confirmer">Confirmer la présence</button><p id="ici"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11.240V7.500C9 6.120 10.120 5 11.500 5S14 6.120 14 7.500v3.740c1.210-.810 2-2.180 2-3.740C16 5.010 13.990 3 11.500 3S7 5.010 7 7.500c0 1.560.790 2.930 2 3.740zm9.840 4.630l-4.540-2.260c-.170-.070-.350-.110-.540-.110H13v-6c0-.830-.670-1.500-1.500-1.500S10 6.670 10 7.500v10.740l-3.430-.720c-.080-.010-.150-.030-.240-.030-.310 0-.590.130-.790.330l-.790.800 4.940 4.940c.270.270.650.440 1.060.440h6.790c.750 0 1.330-.550 1.440-1.280l.750-5.270c.010-.070.020-.140.020-.200 0-.620-.380-1.160-.910-1.380z"/></svg>Cliquez ici pour confirmer</p></section>
+<section id="lieu"><h2>Lieu de la réception</h2><p id="adresse"></p></section>
+<section class="page" id="itineraire"><h2>Itinéraire</h2><p class="sous">Comment venir à la fête</p><a id="versmaps" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=3491%20chemin%20Royal%2C%20Saint-Fran%C3%A7ois-de-l%27%C3%8Ele-d%27Orl%C3%A9ans%2C%20QC%20G0A%203S0%2C%20Canada&amp;waypoints=3743%20chemin%20Royal%2C%20Saint-Fran%C3%A7ois-de-l%27%C3%8Ele-d%27Orl%C3%A9ans%2C%20QC%20G0A%203S0%2C%20Canada" aria-label="Ouvrir l’itinéraire dans Google Maps"><svg id="carteroute" viewBox="0 0 800 600" role="img" aria-label="Carte de l’île d’Orléans : le trajet part du pont, suit le chemin Royal jusqu’à la cérémonie, puis jusqu’à la réception">
+<rect width="800" height="600" fill="#a9c4ee"/><path d="M-11 629L6 616L4 614L8 616L7 611L11 614L9 609L12 605L10 612L15 607L16 610L20 611L25 606L25 610L28 606L27 611L34 619L71 620L86 618L112 610L129 612L133 613L132 617L152 622L157 619L173 620L195 616L217 605L229 607L236 603L235 597L231 595L235 594L238 595L236 597L238 602L250 603L260 607L277 600L280 603L291 602L298 605L314 605L315 608L324 611L333 605L339 605L352 599L364 601L368 599L368 594L377 586L382 585L392 575L402 569L417 556L428 542L435 542L442 537L448 520L455 516L458 509L476 492L489 483L508 479L520 480L524 475L522 469L525 475L528 474L551 452L558 451L573 437L584 440L598 427L608 442L612 442L622 435L621 455L623 450L658 455L676 435L682 421L703 409L720 388L721 382L736 376L737 370L743 369L751 360L754 372L766 385L766 392L767 388L773 390L779 392L779 395L781 396L780 393L787 391L802 392L820 374L820 629L-11 629zM727 -29L711 -26L693 -27L688 -24L675 -27L640 -18L613 -14L577 -3L571 -9L567 -8L564 0L569 6L562 14L518 37L514 36L514 39L496 47L487 55L489 63L484 58L481 57L472 64L470 63L450 74L421 96L420 94L422 100L413 106L411 110L377 147L377 150L368 156L366 155L365 159L334 183L325 178L330 185L290 221L261 258L255 269L252 267L250 274L246 274L242 284L244 290L238 298L239 305L228 320L224 323L219 315L221 325L205 343L156 373L149 382L142 384L125 400L123 403L126 400L127 403L124 405L122 403L115 409L103 412L85 422L72 436L73 438L71 436L56 450L50 459L51 464L43 469L31 488L31 501L27 503L22 502L16 512L17 518L15 513L3 530L-20 543L-20 -29L727 -29zM733 228L770 179L775 177L781 181L783 184L780 196L762 213L734 231L733 228z" fill="#e9edf6" stroke="#8fa9d6" stroke-width="1.5"/><path d="M747 50L743 43L740 46L733 44L728 45L724 51L716 50L710 56L705 55L692 61L679 59L674 55L668 54L669 48L668 47L660 48L652 46L623 55L603 66L588 68L583 73L548 93L478 117L464 127L442 148L438 156L414 182L409 185L405 193L392 211L386 222L338 279L304 309L283 322L261 330L239 344L223 368L191 399L183 405L159 416L154 421L149 433L147 431L148 429L147 428L142 431L142 433L146 432L148 435L125 453L118 466L112 469L101 479L87 506L82 522L59 549L57 553L59 561L64 564L64 566L67 566L68 569L77 571L79 569L80 571L92 559L99 556L108 559L112 558L117 559L128 557L131 560L141 558L147 561L147 559L150 558L154 561L156 559L160 559L163 561L174 557L185 559L200 554L209 555L216 553L220 553L224 556L229 555L229 553L223 554L223 553L236 548L242 543L252 541L258 534L265 539L279 539L281 540L284 538L296 536L309 530L314 532L320 531L326 526L328 528L328 531L330 533L332 532L330 533L329 530L332 529L334 532L332 527L376 492L387 475L400 463L405 451L409 448L418 438L427 433L429 426L429 422L426 420L433 424L448 417L453 419L458 413L462 412L465 407L469 405L472 406L478 401L479 398L475 395L484 398L496 392L506 389L522 379L531 371L536 370L540 364L547 362L548 365L550 360L556 354L560 353L567 342L573 339L578 332L582 330L599 288L605 282L617 260L624 253L629 244L632 242L652 216L650 206L652 209L659 205L665 197L679 187L686 174L692 168L696 158L703 144L711 138L712 132L720 124L724 127L720 124L722 116L726 114L732 95L732 79L740 72L748 57L747 50z" fill="#fff" stroke="#c39a3f" stroke-width="3"/><path d="M124 485L138 481L143 483M143 486L120 507L109 522L69 544L59 556L60 560L63 563L73 566L80 563L87 556L101 553L108 554L123 551L151 537L187 536L196 534M196 440L144 484M144 484L196 534M274 518L291 520L316 528L330 525L377 488L386 473L404 449L428 424L459 411L473 402L479 396L492 393L521 379L526 374L535 369L559 350L577 303L620 235L631 211L641 199L669 175L694 137L714 112L691 85L680 83L670 85L662 83L650 72L624 67L591 95L540 111L513 127L503 127L459 156L414 197L407 217L400 227L380 247L370 264L341 287L297 335L229 398L223 409L196 440M196 440L236 481M196 534L200 535L225 533L256 517L272 518M236 481L273 517" fill="none" stroke="#b9c4de" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M51 464L125 485L138 481L141 482L169 508L194 532L198 535L227 532L254 518L259 517L291 520L316 528L330 525L377 488L386 473L404 449L428 424L459 411L473 402L479 396L492 393L521 379L526 374L535 369L559 350L577 303L620 235L631 211L641 199L668 176L679 161" stroke="#fff" stroke-width="15"/><path d="M679 161L696 134L714 112L714 111" stroke="#fff" stroke-width="15"/><path class="trajet" pathLength="100" d="M51 464L125 485L138 481L141 482L169 508L194 532L198 535L227 532L254 518L259 517L291 520L316 528L330 525L377 488L386 473L404 449L428 424L459 411L473 402L479 396L492 393L521 379L526 374L535 369L559 350L577 303L620 235L631 211L641 199L668 176L679 161" stroke="#1d4fc4" stroke-width="8"/><path class="trajet t2" pathLength="100" d="M679 161L696 134L714 112L714 111" stroke="#c39a3f" stroke-width="8"/></g>
+<g font-family="Tinos,Times New Roman,serif" fill="#0b2260"><text x="355" y="365" font-size="38" font-style="italic" text-anchor="middle" transform="rotate(-37 355 365)" fill="#46547e">Île d’Orléans</text><text x="590" y="476" font-size="31" font-style="italic" fill="#27447f" text-anchor="middle">Fleuve Saint-Laurent</text>
+<circle cx="51" cy="464" r="12" fill="#1d4fc4" stroke="#fff" stroke-width="4"/><path d="M51 344V446" stroke="#1d4fc4" stroke-width="3" stroke-dasharray="7 7"/><g font-size="38" font-weight="700"><text x="20" y="296">Pont de l’Île</text><text x="20" y="332" font-size="32" font-weight="400">en venant de Québec</text>
+<rect x="496" y="212" width="292" height="94" rx="10" fill="#fff" stroke="#c39a3f" stroke-width="2"/><text x="642" y="252" text-anchor="middle">1. Cérémonie</text><text x="642" y="290" text-anchor="middle" font-size="33" font-weight="400">16 h 30</text>
+<rect x="366" y="14" width="292" height="94" rx="10" fill="#fff" stroke="#c39a3f" stroke-width="2"/><text x="512" y="54" text-anchor="middle">2. Réception</text><text x="512" y="92" text-anchor="middle" font-size="33" font-weight="400">accueil à 19 h</text></g><g transform="translate(675 169)"><path d="M0 0C-7-17-24-26-24-44a24 24 0 0 1 48 0C24-26 7-17 0 0z" fill="#0b2260" stroke="#f6e3ae" stroke-width="3"/><text y="-35" fill="#fff" font-size="27" text-anchor="middle" font-weight="700">1</text></g><g transform="translate(714 110)"><path d="M0 0C-7-17-24-26-24-44a24 24 0 0 1 48 0C24-26 7-17 0 0z" fill="#0b2260" stroke="#f6e3ae" stroke-width="3"/><text y="-35" fill="#fff" font-size="27" text-anchor="middle" font-weight="700">2</text></g></g>
+<path id="coeurroute" d="M0 13C-14 3-17-3-17-8a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 5-3 11-17 21z" fill="#c39a3f" stroke="#fff" stroke-width="3" display="none"/></svg></a>
+<ol id="etapes"><li>Depuis Québec, traversez le <b>pont de l’Île d’Orléans</b>.</li><li>Rejoignez le <b>chemin Royal</b> et suivez-le jusqu’à Saint-François, à environ 32 km du pont.</li><li>La réception est à <b>moins de 3 km</b> de la cérémonie, sur le même chemin.</li></ol>
+<div class="aller"><a class="bleu" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=3743%20chemin%20Royal%2C%20Saint-Fran%C3%A7ois-de-l%27%C3%8Ele-d%27Orl%C3%A9ans%2C%20QC%20G0A%203S0%2C%20Canada"><b>Aller à la cérémonie</b>3743, chemin Royal</a><a class="bleu" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=3491%20chemin%20Royal%2C%20Saint-Fran%C3%A7ois-de-l%27%C3%8Ele-d%27Orl%C3%A9ans%2C%20QC%20G0A%203S0%2C%20Canada"><b>Aller à la réception</b>3491, chemin Royal</a></div><p class="source">Carte : © OpenStreetMap, Overture Maps</p></section>
+
+<section id="tenue"><span class="flotte bq"><img src="img/bouquet.webp" alt=""></span><h2>Dress code</h2><p>Classe, en blanc et or</p><div class="ronds"><i style="background:#fff"></i><i style="background:#c39a3f"></i></div></section>
+
+<section class="page"><h2>Programme du jour</h2><ol id="prog"></ol></section>
+
+<section class="page" id="livre"><h2>Livre d’or</h2><form id="fvoeu"><input id="vnom" aria-label="Votre nom" placeholder="Entrez votre nom*" autocomplete="name" maxlength="60" required><textarea id="vmot" aria-label="Vos vœux" placeholder="Entrez vos vœux*" maxlength="600" required></textarea><div class="ligne"><button type="button" id="baguette" aria-label="Proposer un texte" title="Proposer un texte">🪄</button><button class="bleu" id="voeu">ENVOYER UN VŒU</button></div><p id="vetat" role="status"></p></form><p id="note"></p><div id="voeux"></div><span class="flotte" id="bqlivre"><img src="img/bouquet.webp" alt=""></span></section>
+
+<section id="cadeau"><h2>Boîte cadeau</h2><button id="boite" aria-label="Offrir un cadeau"><span id="autour" aria-hidden="true"></span><img id="grande" src="img/boite.webp" alt=""></button><p id="dire">Appuyez pour offrir un cadeau</p><p id="phrase">Votre présence serait le plus beau des cadeaux !</p></section>
+<section id="fin"><span class="flotte satin"><img src="img/satin.webp" alt=""></span><span class="flotte bq"><img src="img/bouquet.webp" alt=""></span></section>
+<footer class="pied"><button class="souligne" id="again">Revoir la couverture</button><a id="signe" target="_blank" rel="noopener" href="https://wa.me/237658506691?text=Bonjour%20M.%20Raymond%20KODIE%2C%20j%E2%80%99ai%20vu%20l%E2%80%99invitation%20de%20Laura%20Estelle%20et%20Romaric.%20Je%20veux%20pareil%20pour%20mon%20mariage%20%21">Réalisé par<b>M. Raymond Kodie</b><span class="filet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.200C3.500 15 1.700 11 1.700 8A5.500 5.500 0 0 1 12 5.300 5.500 5.500 0 0 1 22.300 8c0 3-1.800 7-10.300 13.200z"/></svg></span><u>Je veux pareil pour mon mariage</u></a></footer>
+</main>
+<button id="defile" aria-label="Défilement automatique" aria-pressed="false" title="Arrêter ou reprendre le défilement"><svg viewBox="0 0 24 24"><path class="fl" d="M6 5l6 6 6-6M6 13l6 6 6-6"/><path class="pa" d="M8 5v14M16 5v14"/></svg></button>
+<button id="son" aria-label="Musique" aria-pressed="false" title="Couper ou lancer la musique"><i></i><i></i><i></i><i></i></button>
+<audio id="musique" src="son/ambiance-fete.mp3" loop preload="auto"></audio>
+
+<dialog id="dpres"><div><button class="x" aria-label="Fermer">×</button><h2>Serez-vous des nôtres ?</h2><div class="choix"><button class="bleu" id="oui" aria-expanded="false" aria-controls="volet">Oui, avec joie</button><a class="bleu" id="no" target="_blank" rel="noopener">Je ne pourrai pas venir</a></div>
+<div id="volet"><form id="fpres"><div class="deux"><label>Prénom<input id="prenom" autocomplete="given-name" maxlength="50" required></label><label>Nom<input id="nom" autocomplete="family-name" maxlength="50" required></label></div>
+<label>Numéro WhatsApp (facultatif)<input id="tel" type="tel" autocomplete="tel" maxlength="25"></label>
+<div class="deux"><label>Adultes, vous compris<select id="adultes"></select></label><label>Enfants<select id="enfants"></select></label></div>
+<fieldset><legend>Vous serez là pour</legend><div id="moments"></div></fieldset>
+<label>Allergies ou régime (facultatif)<input id="regime" maxlength="150"></label>
+<label class="case"><input type="checkbox" id="voyage">Je viens de loin : envoyez-moi les infos de voyage et d’hébergement</label>
+<a class="bleu" id="yes" target="_blank" rel="noopener">Confirmer ma présence</a><p id="merci" role="status"></p></form></div></div></dialog>
+<dialog id="dcadeau"><div><button class="x" aria-label="Fermer">×</button><h2>Offrir un cadeau</h2><p class="mot">Votre présence serait le plus beau des cadeaux ! Si vous souhaitez aussi gâter les mariés, créez votre carte.</p>
+<form id="fcadeau"><fieldset id="genre"><legend class="cache">Type de cadeau</legend><label><input type="radio" name="genre" id="gcarte" value="carte" checked><span>Carte cadeau</span></label><label><input type="radio" name="genre" id="gargent" value="argent"><span>Envoyer de l’argent</span></label></fieldset>
+<div class="somme"><label>Montant<input id="montant" type="number" inputmode="decimal" min="1" max="99999999" step="any" placeholder="Votre montant" required></label><label>Monnaie<select id="devise"><option value="CAD">$ canadien</option><option value="EUR">Euro</option><option value="XAF">Franc CFA</option><option value="USD">$ américain</option></select></label></div>
+<label>De la part de<input id="cnom" autocomplete="name" maxlength="50" required></label>
+<label>Votre petit mot (facultatif)<textarea id="cmot" maxlength="140" rows="2"></textarea></label>
+<div class="cc" id="apercu" aria-label="Aperçu de votre carte"></div>
+<a class="bleu" id="offrir" target="_blank" rel="noopener">Envoyer ma carte par WhatsApp</a><p id="cetat" role="status"></p><p id="payer"></p></form></div></dialog>
+<dialog id="drecu"><div><h2>Un cadeau pour vous</h2><div class="cc" id="recue"></div><p class="mot">Cette carte annonce le cadeau de votre invité. Elle ne vaut pas paiement.</p><button class="bleu x2">Voir le billet</button></div></dialog>
+
+<script>{
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),root=document.documentElement,doux=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// Adresse de votre script Google (voir installer-les-voeux.md). Vide : mode maquette.
+const ENREGISTREMENT='';
+// Lien du billet, pour les cartes cadeaux. Vide : l'adresse de la page.
+const BILLET='';
+// Où envoyer l'argent, affiché sous la carte. Exemple : ['Interac : adresse@exemple.com','Mobile Money : 6 00 00 00 00']
+const PAIEMENT=[];
+// Programme : heure, moment, image
+const PROGRAMME=[['16 h 30','Cérémonie civile','registre'],['Ensuite','Vin d’honneur','flutes'],['Ensuite','Gâteau d’anniversaire de la mariée','gateau'],['19 h 00','Accueil des invités','bouquet'],['20 h 00','Réception','alliances']];
+
+$('#prog').innerHTML=PROGRAMME.map(([h,t,g],i)=>`<li style="--i:${i}"><img src="img/${g}.webp" alt=""><span>${h||'À préciser'}</span><i></i><div>${t}</div></li>`).join('');
+new IntersectionObserver((l,o)=>l[0].isIntersecting&&($('#prog').classList.add('la'),o.disconnect()),{threshold:.3}).observe($('#prog'));
+$('#adresse').innerHTML='<b>Centre Le Sillon, salle 554</b>Municipalité de Saint-François<br>3491, chemin Royal<br>Saint-François-de-l’Île-d’Orléans<br>Québec, Canada G0A 3S0';
+
+// Itinéraire : le trajet se trace, puis un cœur le parcourt
+new IntersectionObserver((l,o)=>{if(!l[0].isIntersecting)return;o.disconnect();$('#itineraire').classList.add('la');if(doux)return;
+const[a,b]=$$('.trajet'),k=$('#coeurroute'),A=a.getTotalLength(),B=b.getTotalLength(),debut=performance.now()+4800;k.removeAttribute('display');k.style.opacity=0;
+const va=t=>{if(t>debut){const d=Math.min(1,((t-debut)%9000)/9000*1.15)*(A+B),q=d<A?a.getPointAtLength(d):b.getPointAtLength(d-A);k.setAttribute('transform',`translate(${q.x} ${q.y})`);k.style.opacity=1}requestAnimationFrame(va)};requestAnimationFrame(va)},{threshold:.35}).observe($('#itineraire'));
+
+// Cartouches : épaules arrondies et fronton en arc, en haut comme en bas
+{const d=(w,h,i)=>{const s=Math.min(w*.155,84),r=w*.075,a=w*.31,k=w/2,q=w*.022,x0=i,x1=w-i,t=s+i,b=h-s-i,R=r-i*.4,A=a-i*.9,ry=s;return`M${x0} ${t+R}Q${x0} ${t} ${x0+R} ${t}H${k-A-q}Q${k-A} ${t} ${k-A+q*.6} ${t-q*1.3}C${k-A*.62} ${i-s*.14} ${k+A*.62} ${i-s*.14} ${k+A-q*.6} ${t-q*1.3}Q${k+A} ${t} ${k+A+q} ${t}H${x1-R}Q${x1} ${t} ${x1} ${t+R}V${b-R}Q${x1} ${b} ${x1-R} ${b}H${k+A+q}Q${k+A} ${b} ${k+A-q*.6} ${b+q*1.3}C${k+A*.62} ${h-i+s*.14} ${k-A*.62} ${h-i+s*.14} ${k-A+q*.6} ${b+q*1.3}Q${k-A} ${b} ${k-A-q} ${b}H${x0+R}Q${x0} ${b} ${x0} ${b-R}z`};
+const ro=new ResizeObserver(l=>l.forEach(({target:c})=>{const w=c.clientWidth,h=c.clientHeight;c.querySelector('.fond').style.clipPath=`path('${d(w,h,0)}')`;c.querySelector('svg').innerHTML=`<path d="${d(w,h,8)}" stroke="#c39a3f" stroke-width="2.5"/><path d="${d(w,h,13)}" stroke="#0b2260"/>`}));
+$$('.cart').forEach(c=>{c.insertAdjacentHTML('afterbegin','<div class="fond"></div><svg aria-hidden="true"></svg>');ro.observe(c)})}
+
+// Compte à rebours et calendrier
+{const jour=new Date('2027-06-12T16:30:00-04:00'),tic=()=>{const s=Math.max(0,Math.floor((jour-Date.now())/1e3));$('#compte').innerHTML=[[Math.floor(s/86400),'jours'],[Math.floor(s/3600)%24,'heures'],[Math.floor(s/60)%60,'min'],[s%60,'sec']].map(([v,u])=>`<span><b>${v}</b>${u}</span>`).join('')};tic();setInterval(tic,1e3);
+$('#cal ol').innerHTML=['Lu','Ma','Me','Je','Ve','Sa','Di'].map(j=>`<li class="j">${j}</li>`).join('')+'<li></li>'.repeat((new Date(2027,5,1).getDay()+6)%7)+Array.from({length:30},(_,i)=>`<li${i==11?' class="oui"':''}>${i+1}</li>`).join('')}
+
+// Listes du formulaire de présence
+const options=(a,b)=>Array.from({length:b-a+1},(_,i)=>`<option>${a+i}</option>`).join('');
+$('#adultes').innerHTML=options(1,10);$('#enfants').innerHTML=options(0,10);
+$('#moments').innerHTML=['Cérémonie civile','Vin d’honneur','Réception'].map((m,i)=>`<label class="case"><input type="checkbox" id="m${i}" value="${m}" checked>${m}</label>`).join('');
+
+// Garder la saisie si la page se recharge
+const champs=[...$$('form input,form select,form textarea')];
+try{const v=JSON.parse(sessionStorage.saisie||'{}');champs.forEach(c=>{if(c.id in v)c.type=='checkbox'?c.checked=v[c.id]:c.value=v[c.id]})}catch{}
+const garde=()=>{try{sessionStorage.saisie=JSON.stringify(Object.fromEntries(champs.map(c=>[c.id,c.type=='checkbox'?c.checked:c.value])))}catch{}};
+
+// Nom de l'invité, lu à la fin du lien : #Famille-Talla
+const lien=t=>'https://wa.me/14189282018?text='+encodeURIComponent(t);let invite='';
+const presence=()=>({type:'presence',invite,reponse:'oui',prenom:$('#prenom').value.trim(),nom:$('#nom').value.trim(),telephone:$('#tel').value.trim(),adultes:+$('#adultes').value,enfants:+$('#enfants').value,moments:[...$$('#moments :checked')].map(c=>c.value).join(', '),regime:$('#regime').value.trim(),voyage:$('#voyage').checked?'oui':'non'});
+const prepare=()=>{const d=presence();$('#yes').href=lien(['Bonjour, je confirme avec joie ma présence au mariage de Laura Estelle et Romaric, le samedi 12 juin 2027.','',`Nom : ${d.prenom} ${d.nom}`,invite&&`Invitation : ${invite}`,`Adultes : ${d.adultes}`,`Enfants : ${d.enfants}`,d.moments&&`Présence : ${d.moments}`,d.regime&&`Allergies ou régime : ${d.regime}`,d.voyage=='oui'&&'Je souhaite recevoir les infos de voyage et d’hébergement.'].filter((l,i)=>l||i==1).join('\n'));garde()};
+const nomme=()=>{let g='';if(!location.hash.startsWith('#cadeau-'))try{g=decodeURIComponent(location.hash.slice(1)).replace(/[-_]+/g,' ').trim().slice(0,40)}catch{}
+const p=$('#pour');if(g){const b=document.createElement('b');b.textContent=g;p.replaceChildren('Cordialement invité',b)}else p.textContent='Cordialement invité';$('#carte').classList.toggle('long',g.length>16);
+if(!$('#vnom').value||$('#vnom').value==invite)$('#vnom').value=g;if(!$('#cnom').value||$('#cnom').value==invite)$('#cnom').value=g;invite=g;
+$('#no').href=lien('Bonjour, je ne pourrai malheureusement pas être présent(e) au mariage de Laura Estelle et Romaric, le 12 juin 2027. Je leur souhaite beaucoup de bonheur !'+(g?'\n'+g:''));prepare()};
+nomme();addEventListener('hashchange',nomme);
+
+// Enregistrement dans la feuille Google
+const envoie=async d=>{const f=await fetch(ENREGISTREMENT,{method:'POST',body:JSON.stringify(d),keepalive:true}),j=await f.json();if(!j.ok)throw Error(j.erreur);return j};
+const cle=()=>{try{return localStorage.cle||=crypto.randomUUID()}catch{return cle.v||=crypto.randomUUID()}};
+
+// Présence
+$('#oui').onclick=e=>{const o=$('#volet').classList.toggle('ouvert');e.currentTarget.setAttribute('aria-expanded',o);if(o)$('#prenom').focus()};
+$('#conf').onclick=()=>$('#dpres').showModal();
+$('#fpres').oninput=()=>{prepare();$('#merci').textContent=''};$('#fpres').onsubmit=e=>e.preventDefault();
+$('#yes').onclick=async e=>{if(!$('#fpres').reportValidity()){e.preventDefault();return}
+const d=presence(),m=$('#merci');petales(e.currentTarget,30);m.textContent=`Merci ${d.prenom} ! Il ne reste qu’à envoyer le message dans WhatsApp.`;
+if(ENREGISTREMENT)try{await envoie({...d,cle:cle()});m.textContent=`Merci ${d.prenom} ! Votre présence est enregistrée.`}catch{}};
+
+// Mur des vœux, lu et relu dans la feuille
+const mur=$('#voeux'),vus=new Set();
+const montre=l=>{const f=document.createDocumentFragment();for(const v of l){const id=v.nom+v.date+v.texte;if(vus.has(id))continue;vus.add(id);const a=document.createElement('article'),p=document.createElement('p'),b=document.createElement('footer'),n=document.createElement('b');p.textContent=v.texte;n.textContent=v.nom;const j=new Date(v.date);b.append(n,v.exemple?'Exemple':isNaN(j)?'':j.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}));a.append(p,b);f.append(a)}
+if(f.childNodes.length)mur.prepend(f)};
+const locaux=()=>{try{return JSON.parse(localStorage.voeuxMaquette||'[]')}catch{return[]}};
+const charge=async()=>{if(!ENREGISTREMENT){montre(locaux());$('#note').textContent='Pour le moment, un vœu écrit ici ne se voit que sur votre appareil.';return}
+try{const l=(await(await fetch(ENREGISTREMENT)).json()).voeux;montre(l);$('#note').textContent=l.length||vus.size?'':'Soyez la première personne à leur laisser un mot, juste au-dessus.'}catch{if(!vus.size)$('#note').textContent='Les vœux ne s’affichent pas pour le moment. Vérifiez votre connexion et rechargez la page.'}};
+charge();if(ENREGISTREMENT)setInterval(()=>document.hidden||charge(),6e4);
+$('#fvoeu').oninput=()=>{garde();$('#vetat').textContent=''};
+$('#fvoeu').onsubmit=async e=>{e.preventDefault();const t=$('#vetat'),b=$('#voeu'),v={nom:$('#vnom').value.trim(),texte:$('#vmot').value.trim()};if(!v.nom||!v.texte){t.textContent='Écrivez votre nom et votre message.';return}
+b.disabled=true;t.textContent='Un instant…';
+try{let date=new Date().toISOString();if(ENREGISTREMENT)date=(await envoie({type:'voeu',...v})).date;else try{localStorage.voeuxMaquette=JSON.stringify([{...v,date},...locaux()].slice(0,20))}catch{}
+montre([{...v,date}]);if(ENREGISTREMENT)$('#note').textContent='';$('#vmot').value='';garde();t.textContent='Merci ! Vos vœux sont affichés ci-dessous.';petales(b,24);setTimeout(()=>mur.scrollIntoView({behavior:doux?'auto':'smooth',block:'center'}),900)}
+catch{t.textContent='Vos vœux n’ont pas pu être publiés. Votre texte est gardé : vérifiez votre connexion et réessayez.'}b.disabled=false};
+
+// Baguette : propose un texte à modifier
+{const T=['Que votre maison soit toujours pleine de rires, de musique et de gens qui vous aiment. Félicitations !','Longue vie à votre amour. Nous avons hâte de fêter ce grand jour avec vous.','Que chaque année ensemble soit plus douce que la précédente. Tous nos vœux de bonheur !'];let n=0;$('#baguette').onclick=()=>{const v=$('#vmot');if(v.value.trim()&&!T.includes(v.value)){$('#vetat').textContent='Effacez votre texte pour recevoir une proposition.';return}v.value=T[n++%T.length];garde();$('#vetat').textContent='';v.focus()}}
+
+// Fenêtres
+$$('dialog').forEach(d=>{d.querySelector('.x,.x2').onclick=()=>d.close();d.onclick=e=>{if(e.target==d)d.close()}});
+
+// Boîte cadeau : petits paquets qui s'envolent, étoiles, confettis
+{const P=[[4,34,46,1],[222,18,58,2],[8,136,34,5],[238,150,32,4],[16,228,56,5],[204,222,54,6]],E=[[52,34],[236,64],[16,96],[252,92],[70,10],[196,40]],K=['#f6e3ae','#fff','#5f8bee','#c39a3f'];
+$('#autour').innerHTML=P.map(([x,y,w,n],i)=>`<img class="petit" src="img/petit${n}.webp" alt="" style="left:${x}px;top:${y}px;width:${w}px;--s:${x<150?-1:1};--d:${4.2+i*.5}s;--p:-${i*1.1}s;${i>3?'z-index:2':''}">`).join('')+E.map(([x,y],i)=>`<span class="etoile" style="left:${x}px;top:${y}px;font-size:${14+i%3*5}px;--d:${1.8+i*.3}s;--p:-${i*.5}s">✦</span>`).join('')+Array.from({length:8},(_,i)=>`<i class="conf" style="background:${K[i%4]};border-radius:${i%2?'50%':'1px'};--x:${(i-3.5)*24}px;--y:${-110-i%3*24}px;--d:${2.6+i%4*.4}s;--p:-${i*.45}s"></i>`).join('')}
+$('#boite').onclick=e=>{const b=e.currentTarget;b.classList.add('pop');petales(b,34);setTimeout(()=>{b.classList.remove('pop');$('#dcadeau').showModal()},doux?0:850)};
+
+// Cadeau : la carte est contenue dans son propre lien, #cadeau-…
+{const pose=(el,d)=>{const[g,m,v,n,t]=d,s=(c,x)=>{const e=document.createElement('span');e.className=c;e.textContent=x;return e},i=new Image;i.src='img/bouquet.webp';i.alt='';
+el.replaceChildren(i,s('g',g=='argent'?'Cadeau de mariage':'Carte cadeau'),s('g m',somme(m,v)),s('p','Laura Estelle & Romaric'),...(t?[s('t',t)]:[]),s('d','De la part de '+(n||'…')))};
+const somme=(m,v)=>{const x=+m>0?+m:0;try{return x.toLocaleString('fr-CA',{style:'currency',currency:v,currencyDisplay:v=='XAF'?'code':'symbol',minimumFractionDigits:x%1?2:0,maximumFractionDigits:x%1?2:0}).replace('XAF','FCFA').replace(/\$$/,v=='CAD'?'$ CA':'$')}catch{return''+x}};
+const code=d=>btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(d)))).replace(/=/g,'').replace(/\+/g,'-a').replace(/\//g,'-b');
+const lit=h=>{const d=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(h.replace(/-a/g,'+').replace(/-b/g,'/')),c=>c.charCodeAt())));if(!Array.isArray(d)||d.length!=5||!(+d[1]>0)||!['CAD','EUR','XAF','USD'].includes(d[2]))throw 0;return d.map((x,i)=>i==1?+x:String(x).slice(0,i==4?140:50))};
+const f=$('#fcadeau'),lis=()=>[f.genre.value,+$('#montant').value||0,$('#devise').value,$('#cnom').value.trim(),$('#cmot').value.trim()];
+const maj=()=>{const d=lis(),[g,m,v,n,t]=d;pose($('#apercu'),d);
+$('#payer').textContent=PAIEMENT.length?'Pour remettre votre cadeau : '+PAIEMENT.join(' ; ')+'.':'WhatsApp s’ouvre avec votre carte prête à partir. Rien n’est débité ici : la famille vous répond pour vous dire comment remettre votre cadeau.';
+$('#offrir').href=lien([`Bonjour, voici mon cadeau pour le mariage de Laura Estelle et Romaric.`,'',(g=='argent'?'Envoi d’argent : ':'Carte cadeau : ')+somme(m,v),`De la part de : ${n}`,t?`Mon petit mot : ${t}`:null,'',`Ma carte personnalisée : ${BILLET||location.href.split('#')[0]}#cadeau-${code(d)}`,...(PAIEMENT.length?[]:['','Dites-moi comment vous remettre ce cadeau.'])].filter((l,i,a)=>l||l==='').join('\n'))};
+f.oninput=()=>{maj();garde();$('#cetat').textContent=''};f.onsubmit=e=>e.preventDefault();
+$('#offrir').onclick=e=>{if(!f.reportValidity()){e.preventDefault();return}maj();petales(e.currentTarget,30);$('#cetat').textContent='Merci ! Il ne reste qu’à appuyer sur Envoyer dans WhatsApp.'};
+$('#boite').addEventListener('click',maj);maj();
+const recu=()=>{if(!location.hash.startsWith('#cadeau-'))return;try{pose($('#recue'),lit(location.hash.slice(8)));$('#drecu').open||$('#drecu').showModal()}catch{}};
+$('#drecu .x2').onclick=()=>$('#drecu').close();recu();addEventListener('hashchange',recu)}
+
+// Petits cœurs : jaillissement au toucher, et chute lente sur la couverture
+const K=['#fff','#d9ad4c','#5f8bee','#a9c2fb'],fleur=(c,s,t='')=>`<svg class="${c}" width="${s}" height="${s}" aria-hidden="true" style="${t}"><use href="#f"/></svg>`;
+function petales(el,n){if(doux)return;const r=el.getBoundingClientRect();for(let i=0;i<n;i++){const p=document.createElement('i'),a=Math.random()*6.283,l=50+Math.random()*170,x=Math.cos(a)*l,y=Math.sin(a)*l-80;p.className='pet';p.innerHTML=fleur('',12+Math.random()*13,`fill:${K[i%4]}`);p.style.cssText=`left:${r.left+r.width/2}px;top:${r.top+r.height/3}px;--dx:${x}px;--dy:${y}px;--x:${x*1.5}px;--y:${innerHeight}px;--rr:${10+Math.random()*25}deg;animation-duration:${3+Math.random()*2.5}s`;p.onanimationend=()=>p.remove();(el.closest('dialog')||document.body).append(p)}}
+$('#open').insertAdjacentHTML('afterbegin',Array.from({length:14},(_,i)=>fleur('fleur',11+i%4*4,`left:${(i*37+5)%98}%;top:0;--k:${K[i%4]};opacity:${.3+i%3*.25};--d:${11+i%5*2.5}s;--p:-${i*2.3}s`)).join(''));
+
+// Musique : démarre quand l'invité touche « Ouvrir », se met en pause si la page est cachée
+const zik=$('#musique'),son=$('#son');let voulu=false;
+const joue=()=>{voulu=true;zik.play().catch(()=>{voulu=false})};
+zik.onplay=zik.onpause=()=>{son.classList.toggle('joue',!zik.paused);son.setAttribute('aria-pressed',!zik.paused)};
+son.onclick=()=>{if(zik.paused)joue();else{voulu=false;zik.pause()}};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)zik.pause();else if(voulu)joue()});
+
+// Défilement automatique : il attend quand l'invité touche la page ou écrit, puis reprend
+const defile=$('#defile');let auto=false,attend=0,pos=0,avant=0;
+const pause=ms=>{attend=Math.max(attend,performance.now()+ms)};
+const regle=v=>{auto=v;defile.classList.toggle('va',v);defile.setAttribute('aria-pressed',v);if(v){avant=performance.now();requestAnimationFrame(pas)}};
+const pas=t=>{if(!auto)return;const dt=Math.min(50,t-avant);avant=t;
+if(document.querySelector('dialog[open]')||document.activeElement?.matches('input,textarea,select'))pause(4e3);
+if(Math.abs(scrollY-pos)>4){if(t>attend)pause(4e3);pos=scrollY}
+if(t>attend){pos+=dt*.055;scrollTo(0,pos);if(pos>=root.scrollHeight-innerHeight-1)return regle(false)}
+requestAnimationFrame(pas)};
+['wheel','touchmove','pointerdown','keydown'].forEach(n=>addEventListener(n,e=>{if(!e.target.closest?.('#defile,#son'))pause(4e3)},{passive:true}));
+defile.onclick=()=>{pos=scrollY;attend=0;regle(!auto)};
+
+// Ouverture
+const main=$('main'),couv=$('#open');main.inert=true;
+$('#ouvrir').onclick=e=>{joue();couv.classList.add('va');petales(e.currentTarget,40);root.classList.remove('closed');main.inert=false;pos=0;scrollTo(0,0);attend=performance.now()+4500;if(!doux)regle(true)};
+$('#again').onclick=()=>{regle(false);scrollTo(0,0);main.inert=true;couv.classList.remove('va');root.classList.add('closed')};
+}</script></body></html>
